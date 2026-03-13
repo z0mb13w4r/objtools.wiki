@@ -62,23 +62,23 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   **-A**  
   **--arch-specific**  
-&nbsp;&nbsp;&nbsp; Displays architecture-specific information in the file.
+&nbsp;&nbsp;&nbsp; Displays architecture-specific information in the file. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#arch-specific)
 
   **-I**  
   **--histogram**  
-&nbsp;&nbsp;&nbsp; Display a histogram of bucket list lengths when displaying the contents of the symbol tables.
+&nbsp;&nbsp;&nbsp; Display a histogram of bucket list lengths when displaying the contents of the symbol tables. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#histogram)
 
   **-S**  
   **--section-headers**  
-&nbsp;&nbsp;&nbsp; Displays the information contained in the file's section headers.
+&nbsp;&nbsp;&nbsp; Displays the information contained in the file's section headers. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#section-headers)
 
   **-V**  
   **--version-info**  
-&nbsp;&nbsp;&nbsp; Displays the contents of the version sections in the file.
+&nbsp;&nbsp;&nbsp; Displays the contents of the version sections in the file. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#version-info)
 
   **-d**  
   **--dynamic**  
-&nbsp;&nbsp;&nbsp; Displays the contents of the file's dynamic section.
+&nbsp;&nbsp;&nbsp; Displays the contents of the file's dynamic section. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#dynamic)
 
   **-e**  
   **--headers**  
@@ -87,43 +87,43 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   **-g**  
   **--section-groups**  
-&nbsp;&nbsp;&nbsp; Displays the information contained in the file's section groups.
+&nbsp;&nbsp;&nbsp; Displays the information contained in the file's section groups. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#section-groups)
 
   **-t**  
   **--section-details**  
-&nbsp;&nbsp;&nbsp; Displays the detailed section information. Implies **-S**.
+&nbsp;&nbsp;&nbsp; Displays the detailed section information. Implies **-S**. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#section-details)
 
   **-h**  
   **--file-header**  
-&nbsp;&nbsp;&nbsp; Displays the information contained in the ELF header at the start of the file.
+&nbsp;&nbsp;&nbsp; Displays the information contained in the ELF header at the start of the file. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#file-header)
 
   **-l**  
   **--program-headers**  
-&nbsp;&nbsp;&nbsp; Displays the information contained in the file's segment headers.
+&nbsp;&nbsp;&nbsp; Displays the information contained in the file's segment headers. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#program-headers)
 
   **-n**  
   **--notes**  
-&nbsp;&nbsp;&nbsp; Displays the contents of the NOTE segments.
+&nbsp;&nbsp;&nbsp; Displays the contents of the NOTE segments. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#notes)
 
   **-r**  
   **--relocs**  
-&nbsp;&nbsp;&nbsp; Displays the contents of the file's relocation section.
+&nbsp;&nbsp;&nbsp; Displays the contents of the file's relocation section. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#relocs)
 
   **-s**  
   **--symbols**  
-&nbsp;&nbsp;&nbsp; Displays the entries in the symbol table section of the file.
+&nbsp;&nbsp;&nbsp; Displays the entries in the symbol table section of the file. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#symbols)
 
   **-u**  
   **--unwind**  
-&nbsp;&nbsp;&nbsp; Displays the contents of the file's unwind section.
+&nbsp;&nbsp;&nbsp; Displays the contents of the file's unwind section. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#unwind)
 
   **-D**  
   **--use-dynamic**  
-&nbsp;&nbsp;&nbsp; Use the dynamic section info when displaying symbols.
+&nbsp;&nbsp;&nbsp; Use the dynamic section info when displaying symbols. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#use-dynamic)
 
   **-C**  
   **--demangle**  
-&nbsp;&nbsp;&nbsp; Decode (demangle) low-level symbol names into user-level names. This makes C++ function names readable. Different compilers have different mangling styles.
+&nbsp;&nbsp;&nbsp; Decode (demangle) low-level symbol names into user-level names. This makes C++ function names readable. Different compilers have different mangling styles. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#demangle)
 
   **-x \<section\>**  
   **--hex-dump=\<section\>**  
@@ -155,7 +155,7 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   **-I**  
   **--info**  
-&nbsp;&nbsp;&nbsp; Equivalent to specifying: **--hash** and **--entropy**.
+&nbsp;&nbsp;&nbsp; Equivalent to specifying: **--hash** and **--entropy**. 
 
   **-X**  
   **--hash**  
