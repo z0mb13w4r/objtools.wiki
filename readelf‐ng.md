@@ -4,13 +4,13 @@
 
 ## SYNOPSIS
 
-  readelf-ng [**-H**|**--help**]  
+  readelf-ng [**-a**|**--all**]  
+             [**-H**|**--help**]  
              [**-v**|**--version**]  
              [**-A**|**--arch-specific**]  
              [**-I**|**--histogram**]  
              [**-S**|**--section-headers**]  
              [**-V**|**--version-info**]  
-             [**-a**|**--all**]  
              [**-d**|**--dynamic**]  
              [**-e**|**--headers**]  
              [**-g**|**--section-groups**]  
@@ -35,13 +35,13 @@
              [**-E**|**--entropy**]  
              [**-w**|[**aAcFikKLmrRsptTuUgX**]|  
              **--debug-dump**|[=abbrev,=addr,=cu_index,=frames-interp,=info,=links,=follow-links,=decodedline,=macro,=aranges,=ranges,=str,=pubnames,=pubtypes,=trace_aranges,=trace_abbrev,=trace_info,=gdb_index,=enhanced]]  
-             [**-M** <options>|**--disassembler-options=**<options>]  
-             [**-T** <options>|**--script=**<options>]  
+             [**-M** \<options\>|**--disassembler-options=**\<options\>]  
+             [**-T** \<options\>|**--script=**\<options\>]  
              *elffile...*
 
 ## DESCRIPTION
 
-readelf-ng displays information about one or more ELF format object files. The options control what particular information to display.
+readelf-ng displays information about one or more ELF-format object files. The options control what particular information to display.
 
 *elffile...* are the object files to be examined. 32-bit and 64-bit ELF files are supported, as are archives containing ELF files.
 
@@ -54,6 +54,10 @@ readelf-ng displays information about one or more ELF format object files. The o
   **-v**  
   **--version**  
     Print the version number of readelf-ng and exit.
+
+  **-a**  
+  **--all**  
+    Equivalent to specifying: **--arch-specific**, **--histogram**, **--section-headers**, **--version-info**, **--dynamic**, **--section-groups**, **--file-header**, **--program-headers**, **--notes**, **--relocs**, **--symbols** and **--unwind**.
 
   **-A**  
   **--arch-specific**  
@@ -70,10 +74,6 @@ readelf-ng displays information about one or more ELF format object files. The o
   **-V**  
   **--version-info**  
     Displays the contents of the version sections in the file.
-
-  **-a**  
-  **--all**  
-    Equivalent to specifying: **--arch-specific**, **--histogram**, **--section-headers**, **--version-info**, **--dynamic**, **--section-groups**, **--file-header**, **--program-headers**, **--notes**, **--relocs**, **--symbols** and **--unwind**.
 
   **-d**  
   **--dynamic**  
@@ -165,7 +165,7 @@ readelf-ng displays information about one or more ELF format object files. The o
     Displays the entropy of the object.
 
   **-w|[aAcFikKLmrRsptTuUgX]**  
-  **--debug-dump|[=abbrev,=addr,=cu_index,=frames-interp,=info,=links,=follow-links,=decodedline,=macro,=aranges,=ranges,=str,=pubnames,=pubtypes,=trace_aranges,=trace_abbrev,=trace_info,=gdb_index,=enhanced]**
+  **--debug-dump|[=abbrev, =addr, =cu_index, =frames-interp, =info, =links, =follow-links, =decodedline, =macro, =aranges, =ranges, =str, =pubnames, =pubtypes, =trace_aranges, =trace_abbrev, =trace_info, =gdb_index, =enhanced]**
 
   "a"  
   "=abbrev"  
@@ -299,7 +299,7 @@ readelf-ng displays information about one or more ELF format object files. The o
   "rot13"  
   "rot18"  
   "rot47"  
-    Caesar substitution cipher which rotates alphabet characters by the specified amount.
+    Caesar substitution cypher, which rotates alphabet characters by the specified amount.
 
   "shl8"  
   "shl16"  
