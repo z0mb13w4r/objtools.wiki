@@ -28,8 +28,8 @@
              [**-p** \<section\>|**--string-dump=**\<section\>]  
              [**-U** \<section\>|**--unicode-dump=**\<section\>]  
              [**-R** \<section\>|**--relocated-dump=**\<section\>]  
+             [**-m** \<section\>|**--disassemble=**\<section\>]  
              [**-z**|**--decompress**]  
-             [**-m**|**--disassemble**]  
              [**-I**|**--info**]  
              [**-X**|**--hash**]  
              [**-E**|**--entropy**]  
@@ -144,13 +144,13 @@ readelf-ng displays information about one or more ELF format object files. The o
   **--relocated-dump=\<section\>**  
     Displays the contents of the indicated section as hexadecimal bytes.
 
+  **-m \<section\>**  
+  **--disassemble=\<section\>**  
+    Display the assembler mnemonics for the machine instructions from the input file.
+
   **-z**  
   **--decompress**  
     Requests that the section(s) being dumped by **x**, **R** or **p** options are decompressed before being displayed.
-
-  **-m**  
-  **--disassemble**  
-    Display the assembler mnemonics for the machine instructions from the input file.
 
   **-I**  
   **--info**  
