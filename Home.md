@@ -16,7 +16,7 @@ This suite of tools was inspired by a problem I encountered while comparing two 
 
 **objhash-ng** generates hashes of ELF-format object files for malware detection and digital forensics. The utility is capable of fuzz-hashing and context-triggered piecewise hashing.
 
-**readelf-ng** displays information about one or more ELF format object files. [READ MORE...](https://github.com/z0mb13w4r/objtools/wiki/readelf-ng)
+**readelf-ng** displays information about one or more ELF format object files. [READ MORE...](https://github.com/z0mb13w4r/objtools/wiki/readelf-ng.md)
 
 **readpe-ng** displays information about one or more PE format object files.
 
