@@ -1,5 +1,10 @@
 ## VERSION
 
+```bash
+readelf-ng -v
+```
+![readelf-ng version](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-version.png)
+
 ## ARCH SPECIFIC
 
 ## HISTOGRAM
@@ -82,10 +87,21 @@ readelf-ng -s exampled-32
 
 ## HASH
 
+```bash
+readelf -X exampled-32
+```
+![readelf-ng hash](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-hashes.png)
+
 ## ENTROPY
+
+```bash
+readelf-ng -E exampled-32
+```
+![readelf-ng entroy](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-entropy.png)
 
 ## DISASSEMBLE
 
-
-
-
+```bash
+readelf-ng -m .fini exampled-32
+```
+![readelf-ng disassemle](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-disassemble.png)
