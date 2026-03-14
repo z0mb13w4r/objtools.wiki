@@ -9,33 +9,74 @@ readelf-ng -I exampled-32
 
 ## SECTION HEADERS
 
+```bash
+readelf-ng -S exampled-32
+```
+![readelf-ng section headers](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-section-headers.png)
+
 ## VERSION INFO
+
+```bash
+readelf-ng -S exampled-32
+```
+![readelf-ng version info](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-version-info.png)
 
 ## DYNAMIC
 
-## HEADERS
+```bash
+readelf-ng -d exampled-32
+```
+![readelf-ng dynamic](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-dynamic.png)
 
 ## SECTION GROUPS
 
 ## SECTION DETAILS
 
+```bash
+readelf-ng -t exampled-32
+```
+![readelf-ng section-details](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-section-details.png)
+
 ## FILE HEADER
+
+```bash
+readelf-ng -h exampled-32
+```
+![readelf-ng file-header](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-file-header.png)
 
 ## PROGRAM HEADERS
 
+```bash
+readelf-ng -l exampled-32
+```
+![readelf-ng program-headers](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-program-headers.png)
+
 ## NOTES
+
+```bash
+readelf-ng -n exampled-32
+```
+![readelf-ng notes](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-notes.png)
 
 ## RELOCS
 
+```bash
+readelf-ng -r exampled-32
+```
+![readelf-ng relocs](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-relocs.png)
+
 ## SYMBOLS
+
+```bash
+readelf-ng -s exampled-32
+```
+![readelf-ng symbols](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-symbols.png)
 
 ## UNWIND
 
 ## USE DYNAMIC
 
 ## DEMANGLE
-
-## INFO
 
 ## HASH
 
