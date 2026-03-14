@@ -84,6 +84,7 @@ readelf-ng -s exampled-32
 
 ## ENTROPY
 
+## DISASSEMBLE
 
 
 
