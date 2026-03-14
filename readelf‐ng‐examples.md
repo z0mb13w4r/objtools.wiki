@@ -2,6 +2,11 @@
 
 ## HISTOGRAM
 
+```bash
+readelf-ng -I exampled-32
+```
+![readelf-ng histogram](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-histogram.png)
+
 ## SECTION HEADERS
 
 ## VERSION INFO
