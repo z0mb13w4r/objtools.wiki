@@ -54,7 +54,7 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   **-v**  
   **--version**  
-&nbsp;&nbsp;&nbsp; Print the version number of readelf-ng and exit.
+&nbsp;&nbsp;&nbsp; Print the version number of readelf-ng and exit. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#version)
 
   **-a**  
   **--all**  
@@ -147,7 +147,7 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   **-m \<section\>**  
   **--disassemble=\<section\>**  
-&nbsp;&nbsp;&nbsp; Display the assembler mnemonics for the machine instructions from the input file.
+&nbsp;&nbsp;&nbsp; Display the assembler mnemonics for the machine instructions from the input file. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#disassemble)
 
   **-z**  
   **--decompress**  
@@ -159,11 +159,11 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   **-X**  
   **--hash**  
-&nbsp;&nbsp;&nbsp; Calculates and displays the SHA-256 hash.
+&nbsp;&nbsp;&nbsp; Calculates and displays the SHA-256 hash. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#hash)
 
   **-E**  
   **--entropy**  
-&nbsp;&nbsp;&nbsp; Displays the entropy of the object.
+&nbsp;&nbsp;&nbsp; Displays the entropy of the object. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#entropy)
 
   **-w|[aAcFikKLmrRsptTuUgX]**  
   **--debug-dump|[=abbrev, =addr, =cu_index, =frames-interp, =info, =links, =follow-links, =decodedline, =macro, =aranges, =ranges, =str, =pubnames, =pubtypes, =trace_aranges, =trace_abbrev, =trace_info, =gdb_index, =enhanced]**
