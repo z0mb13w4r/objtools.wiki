@@ -7,6 +7,11 @@ readelf-ng -v
 
 ## ARCH SPECIFIC
 
+```bash
+readelf-ng -A exampled-32
+```
+![readelf-ng arch-specific](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-arch-specific.png)
+
 ## HISTOGRAM
 
 ```bash
@@ -36,6 +41,11 @@ readelf-ng -d exampled-32
 ![readelf-ng dynamic](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-dynamic.png)
 
 ## SECTION GROUPS
+
+```bash
+readelf-ng -g exampled-32.o
+```
+![readelf-ng section groups](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-section-groups.png)
 
 ## SECTION DETAILS
 
@@ -81,9 +91,10 @@ readelf-ng -s exampled-32
 
 ## UNWIND
 
-## USE DYNAMIC
-
-## DEMANGLE
+```bash
+readelf-ng -u exampled-arm32
+```
+![readelf-ng unwind](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-unwind.png)
 
 ## HASH
 
