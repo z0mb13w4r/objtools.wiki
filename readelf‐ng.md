@@ -119,11 +119,11 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   **-D**  
   **--use-dynamic**  
-&nbsp;&nbsp;&nbsp; Use the dynamic section info when displaying symbols. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#use-dynamic)
+&nbsp;&nbsp;&nbsp; Use the dynamic section info when displaying symbols.
 
   **-C**  
   **--demangle**  
-&nbsp;&nbsp;&nbsp; Decode (demangle) low-level symbol names into user-level names. This makes C++ function names readable. Different compilers have different mangling styles. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90examples#demangle)
+&nbsp;&nbsp;&nbsp; Decode (demangle) low-level symbol names into user-level names. This makes C++ function names readable. Different compilers have different mangling styles.
 
   **-x \<section\>**  
   **--hex-dump=\<section\>**  
