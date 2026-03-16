@@ -26,6 +26,12 @@ readelf-ng -S exampled-32
 ```
 ![readelf-ng section headers](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-section-headers.png)
 
+```bash
+readelf-ng -SX exampled-32
+```
+![readelf-ng hashed section headers 1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-section-headers-hash-1.png)
+![readelf-ng hashed section headers 2](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-section-headers-hash-2.png)
+
 ## VERSION INFO
 
 ```bash
