@@ -170,7 +170,7 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   "a"  
   "=abbrev"  
-&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_abbrev** section.
+&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_abbrev** section. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90dwarf#debug_abbrev)
 
   "A"  
   "=addr"  
@@ -182,11 +182,11 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   "F"  
   "=frames-interp"  
-&nbsp;&nbsp;&nbsp; Display the interpreted contents of a **.debug_frame** section.
+&nbsp;&nbsp;&nbsp; Display the interpreted contents of a **.debug_frame** section. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90dwarf#debug_frame)
 
   "i"  
   "=info"  
-&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_info section**.
+&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_info section**. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90dwarf#debug_info)
 
   "k"  
   "=links"  
@@ -198,15 +198,15 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   "L"  
   "=decodedline"  
-&nbsp;&nbsp;&nbsp; Displays the interpreted contents of the **.debug_line** section.
+&nbsp;&nbsp;&nbsp; Displays the interpreted contents of the **.debug_line** section. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90dwarf#debug_line)
 
   "m"  
   "=macro"  
-&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_macro** and/or **.debug_macinfo** sections.
+&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_macro** and/or **.debug_macinfo** sections. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90dwarf#debug_macro)
 
   "r"  
   "=aranges"  
-&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_aranges** section.
+&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_aranges** section. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90dwarf#debug_aranges)
 
   "R"  
   "=ranges"  
@@ -214,7 +214,7 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   "s"  
   "=str"  
-&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_str** and/or **.debug_line_str** and/or **.debug_str_offsets** sections.
+&nbsp;&nbsp;&nbsp; Displays the contents of the **.debug_str** and/or **.debug_line_str** and/or **.debug_str_offsets** sections. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/readelf%E2%80%90ng%E2%80%90dwarf#debug_str)
 
   "p"  
   "=pubnames"  
