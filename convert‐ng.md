@@ -1,5 +1,5 @@
 ## NAME
-  convert-ng: Swiss Army Knife for manipulating data.
+  convert-ng: Swiss Army Knife for data manipulation.
 
 ## SYNOPSIS
   convert-ng  
