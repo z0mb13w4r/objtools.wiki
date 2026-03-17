@@ -1,5 +1,5 @@
 ## NAME
-  convert-ng: display information about ELF and PE files.
+  convert-ng: Swiss Army Knife for manipulating data.
 
 ## SYNOPSIS
   convert-ng  
@@ -11,7 +11,7 @@
 
 ## DESCRIPTION
 
-  convert-ng is a Swiss Army Knife for manipulating data in complex ways using operations xor, addition, substruction, logical shifts and rotations, base32 and base64.
+  convert-ng is a Swiss Army Knife for manipulating data in complex ways using operations xor, addition, subtraction, logical shifts and rotations, base32 and base64.
 
 ## OPTIONS
 
