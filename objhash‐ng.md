@@ -22,7 +22,7 @@
 
 ## DESCRIPTION
 
-objhash-ng generates hashes of ELF-format object files for malware detection and digital forensics. The utility is capable of fuzz-hashing and context-triggered piecewise hashing. The options control what particular information to display.
+objhash-ng generates hashes of ELF-format object files for malware detection and digital forensics. The utility supports fuzz-hashing and context-triggered piecewise hashing. The options control what particular information to display.
 
 *elffile...* are the object files to be examined. 32-bit and 64-bit ELF files are supported.
 
