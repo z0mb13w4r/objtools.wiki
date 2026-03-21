@@ -41,6 +41,12 @@ readelf-ng -wi exampled-32
 ```
 ![readelf-ng debug_info](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-debug_info.png)
 
+```bash
+readelf-ng -wiX exampled-32.o
+```
+![readelf-ng debug_info 1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-debug_info-enhanced-1.png)
+![readelf-ng debug_info 2](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/readelf-ng/readelf-ng-debug_info-enhanced-2.png)
+
 ## .debug_line
 
 ```bash
