@@ -1,3 +1,10 @@
+## VERSION
+
+```bash
+objhash-ng -V
+```
+![objhash-ng version](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-version.png)
+
 ## HEADERS
 
 ```bash
