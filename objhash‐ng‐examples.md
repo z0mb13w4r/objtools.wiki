@@ -24,3 +24,30 @@ objhash-ng -h --sha512 exampled-32
 objhash-ng -h --ssdeep exampled-32
 ```
 ![objhash-ng headers ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-headers-ssdeep.png)
+
+## SECTIONS
+
+```bash
+objhash-ng -s --md5 exampled-32
+```
+![objhash-ng sections md5](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sections-md5.png)
+
+```bash
+objhash-ng -s --sha1 exampled-32
+```
+![objhash-ng sections sha1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sections-sha1.png)
+
+```bash
+objhash-ng -s --sha256 exampled-32
+```
+![objhash-ng sections sha256](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sections-sha256.png)
+
+```bash
+objhash-ng -s --sha512 exampled-32
+```
+![objhash-ng sections sha512](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sections-sha512.png)
+
+```bash
+objhash-ng -s --ssdeep exampled-32
+```
+![objhash-ng sections ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sections-ssdeep.png)
