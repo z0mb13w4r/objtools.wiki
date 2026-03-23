@@ -34,7 +34,7 @@ objhash-ng generates hashes of ELF-format object files for malware detection and
 
   **-V**  
   **--version**  
-&nbsp;&nbsp;&nbsp; Print the version number of objhash-ng and exit.
+&nbsp;&nbsp;&nbsp; Print the version number of objhash-ng and exit. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/objhash%E2%80%90ng%E2%80%90examples#version)
 
   **-s**  
   **--sections**  
