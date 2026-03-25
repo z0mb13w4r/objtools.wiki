@@ -5,6 +5,33 @@ objhash-ng -V
 ```
 ![objhash-ng version](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-version.png)
 
+## HASH
+
+```bash
+objhash-ng --md5 exampled-32
+```
+![objhash-ng hash md5](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-md5.png)
+
+```bash
+objhash-ng --sha1 exampled-32
+```
+![objhash-ng hash sha1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sha1.png)
+
+```bash
+objhash-ng --sha256 exampled-32
+```
+![objhash-ng hash sha256](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sha256.png)
+
+```bash
+objhash-ng --sha512 exampled-32
+```
+![objhash-ng hash sha512](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sha512.png)
+
+```bash
+objhash-ng --ssdeep exampled-32
+```
+![objhash-ng hash ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-ssdeep.png)
+
 ## HEADERS
 
 ```bash
