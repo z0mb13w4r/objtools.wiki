@@ -73,7 +73,7 @@ objhash-ng generates hashes of ELF-format object files for malware detection and
   **--sha256**  
   **--sha512**  
   **--ssdeep**  
-&nbsp;&nbsp;&nbsp; Encodes the input file using the specified cryptographic hash.
+&nbsp;&nbsp;&nbsp; Encodes the input file using the specified cryptographic hash. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/objhash%E2%80%90ng%E2%80%90examples#hash)
 
 ## COPYRIGHT
 
