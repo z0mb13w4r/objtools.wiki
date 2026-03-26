@@ -112,3 +112,29 @@ objhash-ng -P 4096 --sha512 exampled-32
 objhash-ng -P 4096 --ssdeep exampled-32
 ```
 ![objhash-ng piecewise ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-piecewise-ssdeep.png)
+
+## HEXDUMP
+
+```bash
+objhash-ng -x .strtab --md5 exampled-32
+```
+![objhash-ng hexdump md5](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-md5-1.png)
+![objhash-ng hexdump md5](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-md5-2.png)
+
+```bash
+objhash-ng -x .strtab --sha1 exampled-32
+```
+![objhash-ng hexdump sha1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-sha1-1.png)
+![objhash-ng hexdump sha1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-sha1-2.png)
+
+```bash
+objhash-ng -x .strtab --sha256 exampled-32
+```
+![objhash-ng hexdump sha256](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-sha256-1.png)
+![objhash-ng hexdump sha256](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-sha256-2.png)
+
+```bash
+objhash-ng -x .strtab --sha512 exampled-32
+```
+![objhash-ng hexdump sha512](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-sha512-1.png)
+![objhash-ng hexdump sha512](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-hexdump-sha512-2.png)
