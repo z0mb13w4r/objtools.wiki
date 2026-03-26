@@ -85,3 +85,30 @@ objhash-ng -s --sha512 exampled-32
 objhash-ng -s --ssdeep exampled-32
 ```
 ![objhash-ng sections ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-sections-ssdeep.png)
+
+## PIECEWISE
+
+```bash
+objhash-ng -P 4096 --md5 exampled-32
+```
+![objhash-ng piecewise md5](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-piecewise-md5.png)
+
+```bash
+objhash-ng -P 4096 --sha1 exampled-32
+```
+![objhash-ng piecewise sha1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-piecewise-sha1.png)
+
+```bash
+objhash-ng -P 4096 --sha256 exampled-32
+```
+![objhash-ng piecewise sha256](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-piecewise-sha256.png)
+
+```bash
+objhash-ng -P 4096 --sha512 exampled-32
+```
+![objhash-ng piecewise sha512](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-piecewise-sha512.png)
+
+```bash
+objhash-ng -P 4096 --ssdeep exampled-32
+```
+![objhash-ng piecewise ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-piecewise-ssdeep.png)
