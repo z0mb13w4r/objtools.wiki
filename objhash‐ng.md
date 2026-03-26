@@ -62,7 +62,7 @@ objhash-ng generates hashes of ELF-format object files for malware detection and
 
   **-P \<size\>**  
   **--piecewise=\<size\>**  
-&nbsp;&nbsp;&nbsp; Piecewise mode. Breaks files into chunks before hashing.
+&nbsp;&nbsp;&nbsp; Piecewise mode. Breaks files into chunks before hashing. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/objhash%E2%80%90ng%E2%80%90examples#piecewise)
 
   **-T \<size\>**  
   **--threshold=\<size\>**  
