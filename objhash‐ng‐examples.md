@@ -154,10 +154,10 @@ objhash-ng -P .strtab --sha1 exampled-32
 ![objhash-ng strdump sha1-2](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-strdump-sha1-2.png)
 
 ```bash
-objhash-ng -P .strtab --sha265 exampled-32
+objhash-ng -P .strtab --sha256 exampled-32
 ```
-![objhash-ng strdump sha265-1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-strdump-sha265-1.png)
-![objhash-ng strdump sha265-2](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-strdump-sha265-2.png)
+![objhash-ng strdump sha256-1](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-strdump-sha256-1.png)
+![objhash-ng strdump sha256-2](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-strdump-sha256-2.png)
 
 ```bash
 objhash-ng -P .strtab --sha512 exampled-32
