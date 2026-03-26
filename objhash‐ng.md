@@ -58,7 +58,7 @@ objhash-ng generates hashes of ELF-format object files for malware detection and
 
   **-p \<section\>**  
   **--string-dump=\<section\>**  
-&nbsp;&nbsp;&nbsp; Displays the contents of the indicated section as printable strings.
+&nbsp;&nbsp;&nbsp; Displays the contents of the indicated section as printable strings. [MORE INFO..](https://github.com/z0mb13w4r/objtools/wiki/objhash%E2%80%90ng%E2%80%90examples#strdump)
 
   **-P \<size\>**  
   **--piecewise=\<size\>**  
