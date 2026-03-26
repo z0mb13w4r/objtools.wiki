@@ -54,7 +54,7 @@ objhash-ng generates hashes of ELF-format object files for malware detection and
 
   **-x \<section\>**  
   **--hex-dump=\<section\>**  
-&nbsp;&nbsp;&nbsp; Displays the contents of the indicated section as a hexadecimal.
+&nbsp;&nbsp;&nbsp; Displays the contents of the indicated section as a hexadecimal. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/objhash%E2%80%90ng%E2%80%90examples#hexdump)
 
   **-p \<section\>**  
   **--string-dump=\<section\>**  
