@@ -119,7 +119,7 @@
   base64e  
   base85d  
   base85e  
-&nbsp;&nbsp;&nbsp; Encoding and decoding data using a restricted set of symbols.
+&nbsp;&nbsp;&nbsp; Encoding and decoding data using a restricted set of symbols. [NORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/convert%E2%80%90ng%E2%80%90examples#base)
 
   vigenered  
   vigeneree  
