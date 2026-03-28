@@ -26,3 +26,20 @@ echo RWFjaCBCYXNlNjQgZGlnaXQgcmVwcmVzZW50cyBleGFjdGx5IDYgYml0cyBvZiBkYXRhLg== | 
 echo "<+oue+DGm>@UX=h3&N;" | convert-ng base85d -
 ```
 ![convert-ng base85d](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base85d.png)
+
+## BASE (encode)
+
+```bash
+echo "base32 is super common in CTF's" | convert-ng base32e -
+```
+![convert-ng base32e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base32e.png)
+
+```bash
+echo "base58 is super common in CTF's" | convert-ng base58e -
+```
+![convert-ng base58e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base58e.png)
+
+```bash
+echo "Each Base64 digit represents exactly 6 bits of data." | convert-ng base64e -
+```
+![convert-ng base64e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base64e.png)
