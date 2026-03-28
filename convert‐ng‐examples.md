@@ -5,7 +5,7 @@ convert-ng -V
 ```
 ![convert-ng version](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-version.png)
 
-## BASE (decode)
+## BASE
 
 ```bash
 echo MJQXGZJTGIQGS4ZAON2XAZLSEBRW63LNN5XCA2LOEBBVIRRHOM====== | convert-ng base32d -
@@ -26,8 +26,6 @@ echo RWFjaCBCYXNlNjQgZGlnaXQgcmVwcmVzZW50cyBleGFjdGx5IDYgYml0cyBvZiBkYXRhLg== | 
 echo "<+oue+DGm>@UX=h3&N;" | convert-ng base85d -
 ```
 ![convert-ng base85d](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base85d.png)
-
-## BASE (encode)
 
 ```bash
 echo "base32 is super common in CTF's" | convert-ng base32e -
