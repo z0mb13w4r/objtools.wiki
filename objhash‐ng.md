@@ -50,7 +50,7 @@ objhash-ng generates hashes of ELF-format object files for malware detection and
 
   **-z**  
   **--show-size**  
-&nbsp;&nbsp;&nbsp; Display the file size before hash.
+&nbsp;&nbsp;&nbsp; Display the file size before hash. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/objhash%E2%80%90ng%E2%80%90examples#size)
 
   **-x \<section\>**  
   **--hex-dump=\<section\>**  
