@@ -32,6 +32,23 @@ objhash-ng --ssdeep exampled-32
 ```
 ![objhash-ng hash ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-ssdeep.png)
 
+## SIZE
+
+```bash
+objhash-ng -z --md5 exampled-32
+```
+![objhash-ng size md5](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-size-md5.png)
+
+```bash
+objhash-ng -z --sha512 exampled-32
+```
+![objhash-ng size sha512](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-size-sha512.png)
+
+```bash
+objhash-ng -z --ssdeep exampled-32
+```
+![objhash-ng size ssdeep](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/objhash-ng/objhash-ng-size-ssdeep.png)
+
 ## HEADERS
 
 ```bash
