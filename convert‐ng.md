@@ -21,7 +21,7 @@
 
   **-V**  
   **--version**  
-&nbsp;&nbsp;&nbsp; Print the version number of convert-ng and exit.
+&nbsp;&nbsp;&nbsp; Print the version number of convert-ng and exit. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/convert%E2%80%90ng%E2%80%90examples#version)
 
   **-v**  
   **--verbose**
