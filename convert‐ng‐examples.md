@@ -42,6 +42,18 @@ echo "Each Base64 digit represents exactly 6 bits of data." | convert-ng base64e
 ```
 ![convert-ng base64e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base64e.png)
 
+## ROT
+
+```bash
+echo "Ebgngr zr 13 cynprf!" | convert-ng rot13 -
+```
+![convert-ng rot13](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-rot13.png)
+
+```bash
+echo "*@F DA:? >6 C:89E C@F?5 323J C:89E C@F?5 Wcf E:>6DX" | convert-ng rot47 -
+```
+![convert-ng rot47](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-rot47.png)
+
 ## VIGENERE
 
 ```bash
