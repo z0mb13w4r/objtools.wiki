@@ -123,7 +123,7 @@
 
   vigenered  
   vigeneree  
-&nbsp;&nbsp;&nbsp; Encoding and decoding data using Vigenere Cipher.
+&nbsp;&nbsp;&nbsp; Encoding and decoding data using Vigenere Cipher. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/convert%E2%80%90ng%E2%80%90examples#vigenere)
 
   rol8brute  
   ror8brute  
