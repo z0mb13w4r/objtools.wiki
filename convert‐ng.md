@@ -84,12 +84,12 @@
   bin8d  
   bin16d  
   bin32d  
-&nbsp;&nbsp;&nbsp; Converts a binary byte string back into its raw value.
+&nbsp;&nbsp;&nbsp; Converts a binary byte string back into its raw value. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/convert%E2%80%90ng%E2%80%90examples#bin)
 
   bin8e  
   bin16e  
   bin32e  
-&nbsp;&nbsp;&nbsp; Converts the input string to binary bytes separated by a delimiter.
+&nbsp;&nbsp;&nbsp; Converts the input string to binary bytes separated by a delimiter. [MORE INFO...](https://github.com/z0mb13w4r/objtools/wiki/convert%E2%80%90ng%E2%80%90examples#bin)
 
   dec8d  
   dec16d  
