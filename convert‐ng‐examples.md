@@ -42,6 +42,23 @@ echo "Each Base64 digit represents exactly 6 bits of data." | convert-ng base64e
 ```
 ![convert-ng base64e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base64e.png)
 
+## BIN
+
+```bash
+echo "lets try some binary out!" | convert-ng bin8e -
+```
+![convert-ng bin8e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-bin8e.png)
+
+```bash
+echo "lets try some binary out!" | convert-ng bin16e -
+```
+![convert-ng bin16e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-bin16e.png)
+
+```bash
+echo "lets try some binary out!" | convert-ng bin32e -
+```
+![convert-ng bin32e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-bin32e.png)
+
 ## ROT
 
 ```bash
