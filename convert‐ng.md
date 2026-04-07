@@ -55,7 +55,7 @@
   rot13  
   rot18  
   rot47  
-&nbsp;&nbsp;&nbsp; Caesar substitution cipher which rotates alphabet characters by the specified amount.
+&nbsp;&nbsp;&nbsp; Caesar substitution cipher which rotates alphabet characters by the specified amount. [MORE INFO..](https://github.com/z0mb13w4r/objtools/wiki/convert%E2%80%90ng%E2%80%90examples#rot)
 
   shl8  
   shl16  
