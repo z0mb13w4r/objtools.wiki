@@ -41,3 +41,15 @@ echo "base58 is super common in CTF's" | convert-ng base58e -
 echo "Each Base64 digit represents exactly 6 bits of data." | convert-ng base64e -
 ```
 ![convert-ng base64e](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-base64e.png)
+
+## VIGENERE
+
+```bash
+echo "B lhb jbgrtske podaee" | convert-ng vigenered{'tango'} -
+```
+![convert-ng vigenered](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-vigenered.png)
+
+```bash
+echo "I luv vigenere cipher" | convert-ng vigeneree{'tango'} -
+```
+![convert-ng vigeneree](https://github.com/z0mb13w4r/z0mb13w4r/blob/main/convert-ng/convert-ng-vigeneree.png)
