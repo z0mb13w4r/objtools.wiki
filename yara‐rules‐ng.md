@@ -1,4 +1,5 @@
 ## NAME
+  yara-rules-ng: display signature matches from successful YARA rules comparisons.
 
 ## SYNOPSIS
   yara-rules-ng  
@@ -6,13 +7,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-v**|**--version**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-V**|**--verbose**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-u**|**--update**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-z**|**--yara-z0mb13w4r**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-r**|**--yara-rules**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-f**|**--yara-forge**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-c** \<yara rules\>|**--check** \<yara rules\>]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*objfile...*
 
 ## DESCRIPTION
-
+This is a bash script that was inspired by the REMnux yara-rules script. This script can be used to scan against a collection of open-source YARA rules, including Yara Rules Project, Yara-Forge and z0mb13w4r YARA rules.
 
 ## OPTIONS
   **-h**  
@@ -29,19 +31,23 @@
 
   **-u**  
   **--update**  
-&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp; Update or install the YARA rules from YARA Forge, the Yara Rules Project and z0mb13w4r Project.
+
+  **-z**  
+  **--yara-z0mb13w4r**  
+&nbsp;&nbsp;&nbsp; Apply the YARA rules from z0mb13w4r.
 
   **-f**  
   **--yara-forge**  
-&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp; Apply the YARA rules from the YARA Forge.
 
   **-r**  
   **--yara-rules**  
-&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp; Apply the YARA rules from the YARA Rules Project.
 
   **-c \<yara rules\>**  
   **--check \<yara rule\>**  
-&nbsp;&nbsp;&nbsp; 
+&nbsp;&nbsp;&nbsp; Use the specified YARA rule.
 
 ## COPYRIGHT
 
