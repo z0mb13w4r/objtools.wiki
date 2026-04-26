@@ -257,9 +257,22 @@ readelf-ng displays information about one or more ELF-format object files. The o
 
   "arm32"  
   "arm64"  
-  "x86-64"  
   "i386"  
   "i8086"  
+  "x86-64"  
+  "riscv32"  
+  "riscv64"  
+  "mips1"  
+  "mips2"  
+  "mips3"  
+  "mips4"  
+  "mips5"  
+  "mips32"  
+  "mips32r2"  
+  "mips32r6"  
+  "mips64"  
+  "mips64r2"  
+  "mips64r6"  
 &nbsp;&nbsp;&nbsp; Select disassembly for the given architecture.
 
   "amd64"  
