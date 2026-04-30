@@ -5,9 +5,9 @@
   readpe-ng  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-h**|**--help**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-v**|**--version**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-y**|**--verbose**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-V**|**--verbose**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-S**|**--section-headers**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-V**|--version-info]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-F**|--version-info]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-a**|**--all**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-l**|**--lite**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-H**|**--headers**]  
@@ -36,7 +36,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pefile...*
 
 ## DESCRIPTION
-  readpe-ng  displays information about one or more PE format object files. The options control what particular information to display.
+  readpe-ng displays information about one or more PE format object files. The options control what particular information to display.
 
   pefile... are the object files to be examined. 32-bit and 64-bit PE files are supported.
 
@@ -49,7 +49,7 @@
   **--version**  
 &nbsp;&nbsp;&nbsp; Print the version number of readpe-ng and exit.
 
-  **-y**  
+  **-V**  
   **--verbose**  
 &nbsp;&nbsp;&nbsp; Print additional information.
 
@@ -57,7 +57,7 @@
   **--section-headers** 
 &nbsp;&nbsp;&nbsp; Displays the information contained in the file's section headers.
 
-  **-V**  
+  **-F**  
   **--version-info**  
 &nbsp;&nbsp;&nbsp; Displays the information contained in the file's version section.
 
