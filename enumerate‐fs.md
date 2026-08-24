@@ -1,5 +1,5 @@
 ## NAME
-  enumerate-ng: display enumeration and privilege escalation information about the device or firmware image.
+  enumerate-fs: displays enumeration and privilege escalation information about the device or firmware image.
 
 ## SYNOPSIS
 
@@ -10,19 +10,19 @@ enumerate-ng
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-p** \<PASSWORD\>|**--password** \<PASSWORD\>]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-k** \<KEYWORD\>|**--keyword** \<KEYWORD\>]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-d** \<PATH\>|**--path** \<PATH\>]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-m**|**--more**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--system**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--user**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--env**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--tasks**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--network**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--services**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--software**]  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**--useful**]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-x**|**--extreme**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**job**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**user**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**files**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**system**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**network**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**services**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**software**]  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**environment**] 
 
 ## DESCRIPTION
 
-Used for enumeration and privilege escalation to harden devices or understanding how an adversary obtained persistence, privilege escalation, or lateral movement within a network.
+Used for enumeration and privilege escalation to harden devices or to understand how an adversary obtained persistence, privilege escalation, or lateral movement within a network.
 
 ## OPTIONS
 
@@ -46,36 +46,32 @@ Used for enumeration and privilege escalation to harden devices or understanding
   **--keyword \<KEYWORD\>**  
 &nbsp;&nbsp;&nbsp; keyword search.
 
-  **-d \<PATH\>**  
-  **--path \<PATH\>**  
-&nbsp;&nbsp;&nbsp; path to the firmware image.
-
-  **-m**  
-  **--more**  
+  **-x**  
+  **--extreme**  
 &nbsp;&nbsp;&nbsp; more thorough tests.
 
-  **--system**  
+  **system**  
 &nbsp;&nbsp;&nbsp; system information.
 
-  **--user**  
+  **user**  
 &nbsp;&nbsp;&nbsp; user & group information.
 
-  **--env**  
+  **environment**  
 &nbsp;&nbsp;&nbsp; environmental information.
 
-  **--tasks**  
+  **job**  
 &nbsp;&nbsp;&nbsp; jobs & tasks information.
 
-  **--network**  
+  **network**  
 &nbsp;&nbsp;&nbsp; networking information.
 
-  **--services**  
+  **services**  
 &nbsp;&nbsp;&nbsp; services information.
 
-  **--software**  
+  **software**  
 &nbsp;&nbsp;&nbsp; software information.
 
-  **--useful**  
+  **files**  
 &nbsp;&nbsp;&nbsp; interesting files information.
 
 ## COPYRIGHT
