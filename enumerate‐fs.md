@@ -3,7 +3,7 @@
 
 ## SYNOPSIS
 
-enumerate-ng  
+enumerate-fs  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-h**|**--help**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-v**|**--version**]  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[**-u** \<USERNAME\>|**--username** \<USERNAME\>]  
